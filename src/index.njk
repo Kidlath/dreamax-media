@@ -1,0 +1,20 @@
+---
+layout: base.njk
+---
+<section class="intro"><h1>News you can use, stories worth watching, lessons worth keeping.</h1></section>
+{% set latest = collections.posts | reverse %}
+{% for post in latest %}{% if loop.first %}
+<a class="feature" href="{{ post.url }}">
+  {% if post.data.image %}<img src="{{ post.data.image }}" alt="">{% endif %}
+  <span class="tag cat-{{ post.data.category | lower }}">{{ post.data.category }}</span>
+  <h2>{{ post.data.title }}</h2><p>{{ post.data.summary }}</p>
+  <span class="meta">{{ post.date | readableDate }}</span>
+</a>{% endif %}{% endfor %}
+<section class="list">
+{% for post in latest %}{% if not loop.first %}
+<a class="item cat-{{ post.data.category | lower }}" href="{{ post.url }}">
+  <span class="tag cat-{{ post.data.category | lower }}">{{ post.data.category }}</span>
+  <h3>{{ post.data.title }}</h3><p>{{ post.data.summary }}</p>
+  <span class="meta">{{ post.date | readableDate }}</span>
+</a>{% endif %}{% endfor %}
+</section>
