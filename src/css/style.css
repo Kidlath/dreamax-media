@@ -1,0 +1,32 @@
+:root{--ink:#16162a;--paper:#f9f9fc;--line:#dcdce8;--muted:#5c5c78;--brand:#4b2fe0;--news:#c8283d;--entertainment:#b86b00;--education:#0a7d6e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.7 "Source Serif 4",Georgia,serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+h1,h2,h3,.brand,nav,.tag,.meta{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+main,.top,.foot{max-width:960px;margin:0 auto;padding:0 1.25rem}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:1.6rem;text-decoration:none;letter-spacing:-.03em}
+.brand span{color:var(--brand)}
+nav a{margin-left:1.25rem;text-decoration:none;font-weight:500;font-size:1rem}
+nav a:hover{color:var(--brand)}
+.intro h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;max-width:16em;margin:3rem 0 2rem}
+.feature{display:block;text-decoration:none;padding:1.5rem 0 2rem;border-top:3px solid var(--ink)}
+.feature img,.cover{width:100%;max-height:420px;object-fit:cover;margin-bottom:1rem}
+.feature h2{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.12;letter-spacing:-.025em;margin:.5rem 0}
+.feature:hover h2,.item:hover h3{color:var(--brand)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2rem;padding-bottom:3rem}
+.item{text-decoration:none;border-left:4px solid var(--line);padding-left:1rem}
+.item.cat-news{border-color:var(--news)}.item.cat-entertainment{border-color:var(--entertainment)}.item.cat-education{border-color:var(--education)}
+.item h3{font-size:1.3rem;line-height:1.25;margin:.4rem 0}
+.item p,.feature p{margin:.3rem 0;color:var(--muted);font-size:1rem}
+.tag{font-weight:800;font-size:.9rem}
+.tag.cat-news{color:var(--news)}.tag.cat-entertainment{color:var(--entertainment)}.tag.cat-education{color:var(--education)}
+.meta{font-size:.9rem;color:var(--muted)}
+.prose{max-width:680px;padding:2.5rem 0 3rem}
+.prose h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;letter-spacing:-.03em;font-weight:800;margin:.5rem 0 1.5rem}
+.prose img{max-width:100%}
+.ad{margin:2rem 0;min-height:90px}
+.foot{border-top:1px solid var(--line);padding-top:1.5rem;padding-bottom:2rem;color:var(--muted);font-size:.95rem}
+.foot a{margin-right:1rem}
+@media (max-width:600px){nav a{margin-left:.8rem}}
