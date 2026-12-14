@@ -1,0 +1,13 @@
+---
+layout: base.njk
+---
+<article class="prose">
+  <p class="meta"><span class="tag cat-{{ category | lower }}">{{ category }}</span> {{ page.date | readableDate }}</p>
+  <h1>{{ title }}</h1>
+  {% if image %}<img class="cover" src="{{ image }}" alt="">{% endif %}
+  {{ content | safe }}
+  {% if site.adsenseClient %}
+  <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsenseClient }}" data-ad-slot="{{ site.adSlot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+  {% endif %}
+</article>
