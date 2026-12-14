@@ -1,0 +1,23 @@
+backend:
+  name: github
+  repo: Kidlath/dreamax-media
+  branch: main
+
+media_folder: src/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: Articles
+    label_singular: Article
+    folder: src/posts
+    create: true
+    extension: md
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Publish date, widget: datetime }
+      - { name: category, label: Category, widget: select, options: [News, Entertainment, Education] }
+      - { name: summary, label: Short summary, widget: text }
+      - { name: image, label: Cover image, widget: image, required: false }
+      - { name: body, label: Article, widget: markdown }
