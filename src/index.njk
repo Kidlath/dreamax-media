@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 ---
-<section class="intro"><h1>News you can use, stories worth watching, lessons worth keeping.</h1></section>
+<section class="intro"><h1>Habari zenye manufaa, simulizi zinazostahili kufuatiliwa, na maarifa yanayostahili kudumu.</h1></section>
 {% set latest = collections.posts | reverse %}
 {% for post in latest %}{% if loop.first %}
 <a class="feature" href="{{ post.url }}">
