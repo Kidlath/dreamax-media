@@ -3,11 +3,65 @@ layout: base.njk
 ---
 <article class="prose">
   <p class="meta"><span class="tag cat-{{ category | lower }}">{{ category }}</span> {{ page.date | readableDate }}</p>
-  <h1>{{ title }}</h1>
+  <h1 id="article-title">{{ title }}</h1>
+  <div class="tools"><button type="button" id="listen" class="listen">🔊 Sikiliza makala</button></div>
   {% if image %}<img class="cover" src="{{ image }}" alt="">{% endif %}
-  {{ content | safe }}
+  <div id="article-body">{{ content | safe }}</div>
+  <div class="tools share">
+    <span class="meta">Shiriki:</span>
+    <a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url ~ page.url) | urlencode }}" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://wa.me/?text={{ (title ~ ' ' ~ site.url ~ page.url) | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://twitter.com/intent/tweet?text={{ title | urlencode }}&url={{ (site.url ~ page.url) | urlencode }}" target="_blank" rel="noopener">X</a>
+    <button type="button" id="copy">Nakili kiungo</button>
+  </div>
   {% if site.adsenseClient %}
   <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsenseClient }}" data-ad-slot="{{ site.adSlot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
   {% endif %}
 </article>
+<script>
+(function () {
+  var listen = document.getElementById('listen');
+  var copy = document.getElementById('copy');
+  var LABEL = '🔊 Sikiliza makala', STOP = '⏹ Simamisha';
+  if (copy) copy.addEventListener('click', function () {
+    var url = location.href;
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { copy.textContent = 'Kimenakiliwa ✓'; });
+    else window.prompt('Nakili kiungo:', url);
+  });
+  if (!listen) return;
+  if (!('speechSynthesis' in window)) { listen.style.display = 'none'; return; }
+  var synth = window.speechSynthesis;
+  function pickVoice() {
+    var v = synth.getVoices();
+    for (var i = 0; i < v.length; i++) if (v[i].lang.toLowerCase().indexOf('sw') === 0) return v[i];
+    return null;
+  }
+  function chunks(text) {
+    var sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
+    var out = [], cur = '';
+    sentences.forEach(function (s) {
+      if ((cur + s).length > 200 && cur) { out.push(cur); cur = ''; }
+      cur += s;
+    });
+    if (cur) out.push(cur);
+    return out;
+  }
+  listen.addEventListener('click', function () {
+    if (synth.speaking || synth.pending) { synth.cancel(); listen.textContent = LABEL; return; }
+    var title = document.getElementById('article-title').innerText;
+    var body = document.getElementById('article-body').innerText;
+    var parts = chunks((title + '. ' + body).replace(/\s+/g, ' '));
+    var voice = pickVoice();
+    parts.forEach(function (p, i) {
+      var u = new SpeechSynthesisUtterance(p);
+      u.lang = voice ? voice.lang : 'sw-TZ';
+      if (voice) u.voice = voice;
+      if (i === parts.length - 1) u.onend = function () { listen.textContent = LABEL; };
+      synth.speak(u);
+    });
+    listen.textContent = STOP;
+  });
+  window.addEventListener('beforeunload', function () { synth.cancel(); });
+})();
+</script>
