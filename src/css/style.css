@@ -30,3 +30,8 @@ nav a:hover{color:var(--brand)}
 .foot{border-top:1px solid var(--line);padding-top:1.5rem;padding-bottom:2rem;color:var(--muted);font-size:.95rem}
 .foot a{margin-right:1rem}
 @media (max-width:600px){nav a{margin-left:.8rem}}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:1rem 0 1.5rem}
+.tools a,.tools button{font:500 .95rem "Bricolage Grotesque",system-ui,sans-serif;padding:.5rem .9rem;border:1.5px solid var(--ink);border-radius:4px;background:transparent;color:var(--ink);text-decoration:none;cursor:pointer}
+.tools a:hover,.tools button:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.tools .listen{background:var(--ink);color:var(--paper)}
+.tools.share{border-top:1px solid var(--line);padding-top:1.25rem;margin-top:2rem}
