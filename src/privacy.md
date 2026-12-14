@@ -1,6 +1,6 @@
 ---
 layout: page.njk
-title: Privacy policy
+title: Sera ya faragha
 permalink: /privacy/
 ---
 Dreamax Media inaheshimu faragha yako. Hatuwaombi wasomaji wetu kufungua akaunti ili kutumia tovuti yetu, wala hatukusanyi taarifa binafsi za wasomaji kupitia tovuti hii.
