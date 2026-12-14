@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+  <meta name="description" content="{{ summary or site.tagline }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  {% if site.adsenseClient %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsenseClient }}" crossorigin="anonymous"></script>{% endif %}
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">Dreamax<span>Media</span></a>
+    <nav><a href="/">Latest</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+  </header>
+  <main>{{ content | safe }}</main>
+  <footer class="foot">
+    <p>&copy; {{ site.name }}. {{ site.tagline }}.</p>
+    <p><a href="/about/">About</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy policy</a></p>
+  </footer>
+</body>
+</html>
