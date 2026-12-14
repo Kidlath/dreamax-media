@@ -38,7 +38,7 @@ nav a:hover{color:var(--brand)}
 .mast{max-width:960px;margin:0 auto;padding:1.5rem 1.25rem 0;text-align:center}
 .logo{display:inline-flex;align-items:stretch;text-decoration:none;font-family:"Bricolage Grotesque",system-ui,sans-serif;text-transform:uppercase;line-height:1}
 .logo-a{font-weight:800;font-size:clamp(1.9rem,8vw,4.2rem);letter-spacing:-.04em;padding:.12em .1em .12em 0;color:var(--ink)}
-.logo-b{font-weight:800;font-size:clamp(1.9rem,8vw,4.2rem);letter-spacing:-.02em;background:var(--brand);color:#fff;padding:.12em .22em;margin-left:.06em}
+.logo-b{font-weight:800;font-size:clamp(1.9rem,8vw,4.2rem);letter-spacing:-.02em;background:#fa7e04;color:var(--ink);padding:.12em .22em;margin-left:.06em}
 .mast-tag{margin:.6rem 0 0;font:500 .85rem "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .mast nav{margin-top:1rem;padding:.7rem 0;border-top:3px double var(--ink);border-bottom:1px solid var(--line)}
 .mast nav a{margin:0 .9rem}
