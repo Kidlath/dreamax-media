@@ -3,4 +3,4 @@ layout: page.njk
 title: Contact
 permalink: /contact/
 ---
-Questions, corrections or partnership requests: email us at **hello@YOUR-DOMAIN.com**.
+Maswali, Maoni au maombi ya ushirikiano: tutumie email kupitia **dreamaxmedia.tz@gmail.com**.
