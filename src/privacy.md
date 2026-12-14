@@ -3,12 +3,10 @@ layout: page.njk
 title: Privacy policy
 permalink: /privacy/
 ---
-Dreamax Media respects your privacy. We do not ask readers to create accounts or collect personal details on this site.
+Dreamax Media inaheshimu faragha yako. Hatuwaombi wasomaji wetu kufungua akaunti ili kutumia tovuti yetu, wala hatukusanyi taarifa binafsi za wasomaji kupitia tovuti hii.
 
-**Cookies and advertising.** We use Google AdSense to show ads. Google and its partners use cookies to show ads based on your visits to this and other websites. You can opt out of personalised ads at [Google Ads Settings](https://adssettings.google.com).
+**Vidakuzi na matangazo.** Tunatumia huduma ya Google AdSense kuonyesha matangazo kwenye tovuti yetu. Google na washirika wake hutumia vidakuzi (Cookies) kuonyesha matangazo kulingana na matembezi yako kwenye tovuti hii na tovuti nyingine. Unaweza kuchagua kutopokea matangazo yanayolengwa kulingana na taarifa zako kupitia mipangilio ya matangazo ya [Google Ads Settings](https://adssettings.google.com).
 
-**Analytics and logs.** Our hosting provider may keep basic server logs, such as IP address and browser type, for security and performance.
+**Takwimu na taarifa za matumizi.** Mtoa huduma wetu wa upangishaji wa tovuti (Hosting Provider) anaweza kuhifadhi kumbukumbu za msingi za seva, kama vile anwani ya IP na aina ya kivinjari unachotumia. Taarifa hizi hutumika kwa ajili ya usalama, ufuatiliaji wa utendaji na kuboresha huduma za tovuti yetu.
 
-**Contact.** For privacy questions, email hello@YOUR-DOMAIN.com.
-
-Update this policy to match the tools you actually use.
+**Mawasiliano.** Ikiwa una maswali, maoni au unahitaji ufafanuzi kuhusu sera yetu ya faragha, unaweza kuwasiliana nasi kupitia barua pepe: dreamaxmedia.tz@gmail.com.
