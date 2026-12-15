@@ -4,7 +4,7 @@ date: 2026-12-15T01:11:00.000+03:00
 category: News
 summary: Karibu Dreamax Media - Habari zenye manufaa, simulizi zinazostahili
   kufuatiliwa, na maarifa yanayostahili kudumu.
-image: /images/uploads/file_000000003c3c8211bf3181a4fc543972.png
+image: /images/uploads/file_000000003c3c8211bf3181a4fc543972.webp
 ---
 Ni furaha kubwa kukukaribisha kwenye tovuti rasmi ya Dreamax Media, jukwaa lililoanzishwa kwa dhamira ya kuhabarisha, kuelimisha na kuburudisha kupitia maudhui yenye thamani kwa jamii.
 
