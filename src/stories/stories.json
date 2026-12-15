@@ -1,0 +1,1 @@
+{ "layout": "story.njk", "tags": "stories", "kind": "story", "permalink": "/stories/{{ page.fileSlug }}/index.html", "eleventyComputed": { "category": "{{ genre }}" } }
