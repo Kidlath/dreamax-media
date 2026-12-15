@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Hadithi na Riwaya
+permalink: /stories/
+---
+<section class="intro"><h1>Hadithi na Riwaya</h1></section>
+<div class="searchbox" id="search" data-kind="story">
+  <input id="q" type="search" placeholder="Tafuta riwaya au hadithi..." autocomplete="off">
+  <div id="results"></div>
+</div>
+<div id="browse">
+{% if collections.novels.length %}<h2 class="sec">Riwaya</h2><section class="list">
+{% for n in collections.novels %}<a class="item" href="/novels/{{ n.slug }}/"><span class="tag">{{ n.genre }}</span><h3>{{ n.name }}</h3><p>{{ n.summary }}</p><span class="meta">Sura {{ n.count }}</span></a>{% endfor %}
+</section>{% endif %}
+{% if collections.shortStories.length %}<h2 class="sec">Hadithi fupi</h2><section class="list">
+{% for s in collections.shortStories %}<a class="item" href="{{ s.url }}"><span class="tag">{{ s.data.genre }}</span><h3>{{ s.data.title }}</h3><p>{{ s.data.summary }}</p><span class="meta">{{ s.date | readableDate }}</span></a>{% endfor %}
+</section>{% endif %}
+</div>
+<script src="/js/search.js" defer></script>
