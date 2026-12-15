@@ -42,3 +42,14 @@ nav a:hover{color:var(--brand)}
 .mast-tag{margin:.6rem 0 0;font:500 .85rem "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .mast nav{margin-top:1rem;padding:.7rem 0;border-top:3px double var(--ink);border-bottom:1px solid var(--line)}
 .mast nav a{margin:0 .9rem}
+[hidden]{display:none!important}
+.searchbox input{width:100%;font:inherit;font-size:1.1rem;padding:.8rem 1rem;border:2px solid var(--ink);border-radius:4px;background:#fff;margin:.5rem 0 1.5rem}
+.hit{display:block;text-decoration:none;padding:1rem 0;border-top:1px solid var(--line)}
+.hit h3{margin:.2rem 0;font-size:1.25rem}.hit p{margin:0;color:var(--muted);font-size:1rem}
+.sec{font:800 1.5rem "Bricolage Grotesque",system-ui,sans-serif;margin:2rem 0 1rem}
+.chapters{padding-left:1.2rem}.chapters li{margin:.5rem 0}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:.6rem 1.1rem;border-radius:4px;text-decoration:none;font:500 1rem "Bricolage Grotesque",system-ui,sans-serif}
+.btn:hover{background:var(--brand)}
+.chapnav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0;font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.more{border-top:3px solid var(--ink);margin-top:2.5rem;padding-top:1rem}
+.more h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0 0 1rem}
