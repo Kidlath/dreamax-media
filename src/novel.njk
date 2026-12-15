@@ -1,0 +1,20 @@
+---
+layout: base.njk
+pagination:
+  data: collections.novels
+  size: 1
+  alias: novel
+permalink: "/novels/{{ novel.slug }}/"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ novel.name }}"
+  summary: "{{ novel.summary }}"
+---
+<article class="prose">
+  <p class="meta"><span class="tag">{{ novel.genre }}</span> Sura {{ novel.count }}</p>
+  <h1>{{ novel.name }}</h1>
+  {% if novel.image %}<img class="cover" src="{{ novel.image }}" alt="">{% endif %}
+  <p>{{ novel.summary }}</p>
+  <p><a class="btn" href="{{ novel.chapters[0].url }}">Anza kusoma</a></p>
+  <ol class="chapters">{% for c in novel.chapters %}<li><a href="{{ c.url }}">{{ c.data.title }}</a></li>{% endfor %}</ol>
+</article>
