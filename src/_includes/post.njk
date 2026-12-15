@@ -14,6 +14,13 @@ layout: base.njk
     <a href="https://twitter.com/intent/tweet?text={{ title | urlencode }}&url={{ (site.url ~ page.url) | urlencode }}" target="_blank" rel="noopener">X</a>
     <button type="button" id="copy">Nakili kiungo</button>
   </div>
+  {% set pool = collections.stories if kind == 'story' else collections.posts %}
+  {% set more = pool | related(page.url, category, 3, novel) %}
+  {% if more.length %}
+  <section class="more"><h2>Soma pia</h2><div class="list">
+    {% for p in more %}<a class="item" href="{{ p.url }}"><span class="tag">{{ p.data.novel or p.data.category }}</span><h3>{{ p.data.title }}</h3><span class="meta">{{ p.date | readableDate }}</span></a>{% endfor %}
+  </div></section>
+  {% endif %}
   {% if site.adsenseClient %}
   <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsenseClient }}" data-ad-slot="{{ site.adSlot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
