@@ -1,0 +1,13 @@
+---
+layout: post.njk
+---
+{% if novel %}<p class="meta no-read"><a href="/novels/{{ novel | slugify }}/">{{ novel }}</a> · Sura ya {{ chapter }}</p>{% endif %}
+{{ content | safe }}
+{% if novel %}
+{% set nav = collections.stories | chapterNav(novel, page.url) %}
+<nav class="chapnav no-read">
+  {% if nav.prev %}<a href="{{ nav.prev.url }}">← Sura iliyopita</a>{% endif %}
+  <a href="/novels/{{ novel | slugify }}/">Sura zote</a>
+  {% if nav.next %}<a href="{{ nav.next.url }}">Sura inayofuata →</a>{% endif %}
+</nav>
+{% endif %}
