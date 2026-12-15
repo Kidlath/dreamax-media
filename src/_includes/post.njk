@@ -57,7 +57,9 @@ layout: base.njk
   listen.addEventListener('click', function () {
     if (synth.speaking || synth.pending) { synth.cancel(); listen.textContent = LABEL; return; }
     var title = document.getElementById('article-title').innerText;
-    var body = document.getElementById('article-body').innerText;
+        var clone = document.getElementById('article-body').cloneNode(true);
+    clone.querySelectorAll('.no-read').forEach(function (n) { n.remove(); });
+    var body = clone.textContent;
     var parts = chunks((title + '. ' + body).replace(/\s+/g, ' '));
     var voice = pickVoice();
     parts.forEach(function (p, i) {
