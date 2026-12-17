@@ -8,7 +8,7 @@ summary: Neema anafika kijijini na kukutana na bibi yake, lakini, mazingira
   anayoyakuta huko ni ya kutisha na kuogopesha, maangamizi yanatokea, vifo
   vinatokea, viumbe vya kutisha vinamuwinda, neema anahangaikia usalama wake,
   ataweza?
-image: /images/uploads/fb_img_1797537218293.jpg
+image: /images/uploads/haunted_tree__the_glowing_amulet.webp
 ---
 ​Mlango mzito wa mbao wa nyumba ya bibi ulitoa sauti ya kukwaruza iliyosikika kama mtu anayelia kwa maumivu wakati Neema akiusukuma. Ndani, giza lilikuwa limetawala licha ya kwamba jua lilikuwa bado halijazama kabisa. Harufu nzito ya ubani ulioungua, iliyochanganyikana na uvundo wa udongo mbichi na majani yaliyooza, ilimpiga usoni na kumfanya ashindwe kupumua kwa sekunde kadhaa.
 
