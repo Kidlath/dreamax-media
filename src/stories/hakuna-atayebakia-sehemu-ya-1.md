@@ -12,7 +12,7 @@ summary: Kwa macho ya mgeni yeyote yule, Kijiji cha Kisai kilichojificha kwenye
   utulivu kulilala tope zito la siri. Siri nzito na ya kutisha iliyozikwa kwa
   zaidi ya karne moja. Siri ambayo hata wazee wa baraza wenye mvi nyingi
   walitetemeka kuitamka hadharani.
-image: /images/uploads/fb_img_1797455647382.jpg
+image: /images/uploads/haunted_tree__the_glowing_amulet.webp
 ---
 ​Historia ya kweli ya Kisai ilianzia miaka 106 iliyopita. Kipindi hicho, aliishi mwanaume mmoja aliyeitwa Mzee Mukami. Hakuwa mzee wa kawaida, huyu alikuwa ni mganga mwenye nguvu za giza, mtu aliyeaminika kuwa na uwezo wa kuvuka mipaka ya ulimwengu huu na kuzungumza na wafu.
 
