@@ -2,6 +2,7 @@
 title: Hakuna Atayebakia - Sehemu ya 3
 date: 2026-12-19T08:19:00.000+03:00
 genre: Horror
+novel: Hakuna Atayebakia
 chapter: 3
 summary: Neema anakutana na mambo ya kutisha kwa mara ya kwanza, anapambana na
   ushetani uliojigeuza sauti ya baba yake akiomba msaada, anaamka asubuhi
