@@ -9,4 +9,4 @@ Dreamax Media inaheshimu faragha yako. Hatuwaombi wasomaji wetu kufungua akaunti
 
 **Takwimu na taarifa za matumizi.** Mtoa huduma wetu wa upangishaji wa tovuti (Hosting Provider) anaweza kuhifadhi kumbukumbu za msingi za seva, kama vile anwani ya IP na aina ya kivinjari unachotumia. Taarifa hizi hutumika kwa ajili ya usalama, ufuatiliaji wa utendaji na kuboresha huduma za tovuti yetu.
 
-**Mawasiliano.** Ikiwa una maswali, maoni au unahitaji ufafanuzi kuhusu sera yetu ya faragha, unaweza kuwasiliana nasi kupitia barua pepe: dreamaxmedia.tz@gmail.com.
+**Mawasiliano.** Ikiwa una maswali, maoni au unahitaji ufafanuzi kuhusu sera yetu ya faragha, unaweza kuwasiliana nasi kupitia barua pepe: hello@dreamaxmediatz.com
