@@ -2,7 +2,7 @@ backend:
   name: github
   repo: Kidlath/dreamax-media
   branch: main
-  base_url: https://dreamax-media.yassirassan.workers.dev
+  base_url: https://dreamaxmediatz.com
   auth_endpoint: api/auth
 
 media_folder: src/images/uploads
