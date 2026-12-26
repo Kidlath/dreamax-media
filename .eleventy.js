@@ -1,7 +1,7 @@
 module.exports = function (eleventyConfig) {
   ["src/css", "src/js", "src/images", "src/admin/config.yml", "src/ads.txt"].forEach((p) => eleventyConfig.addPassthroughCopy(p));
   eleventyConfig.addFilter("readableDate", (d) =>
-    new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
+    new Date(d).toLocaleDateString("sw-TZ", { day: "numeric", month: "long", year: "numeric" })
   );
   const byChapter = (a, b) => (a.data.chapter || 0) - (b.data.chapter || 0);
   eleventyConfig.addFilter("related", (items, url, category, n, novel) => {
